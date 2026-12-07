@@ -53,7 +53,7 @@ export default function Nav() {
           ))}
           <Link
             href="/contact"
-            className="font-sans font-bold text-[15px] text-navy bg-orange px-[22px] py-3 rounded-[30px] no-underline shadow-[0_6px_20px_rgba(240,120,16,.32)] transition-transform hover:-translate-y-0.5"
+            className="font-sans font-extrabold text-[16px] leading-[24px] text-navy-deep bg-orange px-[22px] py-3 rounded-[30px] no-underline transition-[transform,background-color] hover:-translate-y-0.5 hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-4 focus-visible:outline-teal-light"
           >
             Book a call
           </Link>
@@ -62,7 +62,7 @@ export default function Nav() {
         {/* Mobile CTA only */}
         <Link
           href="/contact"
-          className="p26-burger font-sans font-bold text-[14px] text-navy bg-orange px-5 py-2.5 rounded-[24px] no-underline"
+          className="p26-burger font-sans font-extrabold text-[16px] leading-[24px] text-navy-deep bg-orange px-5 py-2.5 rounded-[24px] no-underline hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-4 focus-visible:outline-teal-light"
         >
           Book a call
         </Link>

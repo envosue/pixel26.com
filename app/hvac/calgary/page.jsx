@@ -41,7 +41,7 @@ const SEC  = 'py-[clamp(70px,9vw,128px)] px-[clamp(20px,5vw,40px)]';
 const WRAP = 'max-w-[1240px] mx-auto';
 const LABEL = 'font-mono text-[13px] tracking-[.2em] uppercase text-teal-dark mb-[18px]';
 const H2   = 'font-display font-bold text-[clamp(34px,4.6vw,60px)] leading-[1.05] tracking-[-.025em] text-navy m-0';
-const btnPrimary = 'inline-block font-sans font-bold text-[17px] text-navy bg-orange px-[34px] py-4 rounded-[34px] no-underline shadow-[0_8px_26px_rgba(240,120,16,.4)] transition-transform hover:-translate-y-0.5';
+const btnPrimary = 'inline-block font-sans font-extrabold text-[20px] leading-[24px] text-navy-deep bg-orange px-[34px] py-4 rounded-[34px] no-underline transition-[transform,background-color] hover:-translate-y-0.5 hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-4 focus-visible:outline-teal-light';
 const btnGhost   = 'inline-block font-sans font-semibold text-[16px] text-navy bg-transparent px-8 py-4 rounded-[34px] no-underline border-[1.5px] border-navy/25 hover:border-navy/50 transition-colors';
 
 /* ── Data ───────────────────────────────────────────────────────────────── */
@@ -282,7 +282,7 @@ export default function HVACCalgary() {
       </section>
 
       {/* ── FAQ ── */}
-      <section className={'bg-white ' + SEC}>
+      <section className={'bg-cloud ' + SEC}>
         <div className={WRAP}>
           <div className="max-w-[680px] mx-auto">
             <div className="text-center mb-[clamp(40px,5vw,60px)]">

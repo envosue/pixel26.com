@@ -164,7 +164,7 @@ export default function Services() {
         <div data-reveal className="relative max-w-[820px] mx-auto text-center">
           <h2 className="font-display font-bold text-[clamp(34px,5vw,60px)] leading-[1.05] tracking-[-.02em] text-white m-0 mb-5">Not sure where to start?</h2>
           <p className="text-[clamp(17px,1.9vw,21px)] leading-[1.6] text-white/[.88] max-w-[540px] mx-auto mb-9">Tell us your goals and we&apos;ll point you at the quickest wins — no pressure, no jargon.</p>
-          <Link href="/contact" className="inline-block font-sans font-bold text-[18px] text-navy bg-orange px-10 py-[18px] rounded-[34px] no-underline shadow-[0_12px_38px_rgba(8,32,42,.32)] transition-transform hover:-translate-y-0.5">Book a free Growth Audit →</Link>
+          <Link href="/contact" className="inline-block font-sans font-extrabold text-[20px] leading-[24px] text-navy-deep bg-orange px-10 py-[18px] rounded-[34px] no-underline transition-[transform,background-color] hover:-translate-y-0.5 hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-4 focus-visible:outline-teal-light">Book a free Growth Audit →</Link>
         </div>
       </section>
 

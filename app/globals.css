@@ -14,6 +14,16 @@
   to   { transform: translateY(0);    opacity: 1; }
 }
 
+/* 404 page: the growth bars rise, then the orange top pixel drops off the chart. */
+@keyframes p26pixel {
+  from { transform: scaleY(0); opacity: 0; }
+  to   { transform: none;      opacity: 1; }
+}
+@keyframes p26fall {
+  0%   { transform: translateY(0) rotate(0); }
+  100% { transform: translateY(110vh) rotate(38deg); }
+}
+
 /* ===== Pixel26 — global base ===== */
 @layer base {
   html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
