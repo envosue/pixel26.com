@@ -1,6 +1,6 @@
 export default function sitemap() {
   const base = 'https://pixel26.com';
-  const routes = ['', '/services', '/about', '/contact'];
+  const routes = ['', '/services', '/about', '/contact', '/audit'];
   return routes.map((r) => ({
     url: `${base}${r}`,
     lastModified: new Date(),
