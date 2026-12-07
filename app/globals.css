@@ -48,20 +48,18 @@
 
 /* ===== Reusable layout patterns (exact brand breakpoints) ===== */
 @layer components {
-  /* Primary CTA (owner 2026-12-07, version 5): light orange #FF8A2A, navy-deep text (6.85:1), navy edge and a hard
-     "pixel" shadow. On dark backgrounds the shadow is white (.p26-cta--dark). */
+  /* Primary CTA (owner 2026-12-07): flat light-orange pill #FF8A2A, navy-deep text (6.85:1), soft orange glow.
+     No border or hard shadow (flat, modern, subtle). .p26-cta--dark is kept as a hook for dark backgrounds. */
   .p26-cta {
     display: inline-block; background: #FF8A2A; color: #062430; font-weight: 800;
-    border: 2px solid #062430; border-radius: 32px; box-shadow: 4px 4px 0 #062430; text-decoration: none;
-    transition: transform .15s cubic-bezier(.22,.61,.36,1), box-shadow .15s cubic-bezier(.22,.61,.36,1);
+    border-radius: 32px; box-shadow: 0 8px 24px rgba(255,138,42,.32); text-decoration: none;
+    transition: transform .2s cubic-bezier(.22,.61,.36,1), box-shadow .2s cubic-bezier(.22,.61,.36,1);
   }
-  .p26-cta:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 #062430; }
-  .p26-cta:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 #062430; }
+  .p26-cta:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(255,138,42,.40); }
+  .p26-cta:active { transform: translateY(0); box-shadow: 0 4px 16px rgba(255,138,42,.32); }
   .p26-cta:focus-visible { outline: 3px solid #87C4D8; outline-offset: 4px; }
-  .p26-cta:disabled { opacity: .6; transform: none; box-shadow: 4px 4px 0 #062430; }
-  .p26-cta--dark { box-shadow: 4px 4px 0 #FFFFFF; }
-  .p26-cta--dark:hover { box-shadow: 6px 6px 0 #FFFFFF; }
-  .p26-cta--dark:active { box-shadow: 2px 2px 0 #FFFFFF; }
+  .p26-cta:disabled { opacity: .6; transform: none; }
+  .p26-cta--dark { box-shadow: 0 8px 24px rgba(255,138,42,.24); }
   @media (prefers-reduced-motion: reduce) { .p26-cta { transition: none; } .p26-cta:hover, .p26-cta:active { transform: none; } }
 
   .p26-desk { display: flex; }
