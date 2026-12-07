@@ -3,9 +3,8 @@ import { useEffect, useState } from 'react';
 import Link from 'next/link';
 
 const LINKS = [
-  { href: '#services', label: 'Services' },
-  { href: '#pricing', label: 'Pricing' },
-  { href: '#faq',      label: 'FAQ' },
+  { href: '/#services', label: 'How it works' },
+  { href: '/#faq',      label: 'FAQ' },
 ];
 
 export default function Nav() {
@@ -19,9 +18,9 @@ export default function Nav() {
   }, []);
 
   const handleAnchor = (e, href) => {
-    if (!href.startsWith('#')) return;
+    if (!href.startsWith('/#') || window.location.pathname !== '/') return;
     e.preventDefault();
-    const el = document.querySelector(href);
+    const el = document.querySelector(href.slice(1));
     if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 
@@ -54,7 +53,7 @@ export default function Nav() {
           ))}
           <Link
             href="/contact"
-            className="font-sans font-bold text-[15px] text-white bg-orange px-[22px] py-3 rounded-[30px] no-underline shadow-[0_6px_20px_rgba(240,120,16,.32)] transition-transform hover:-translate-y-0.5"
+            className="font-sans font-bold text-[15px] text-navy bg-orange px-[22px] py-3 rounded-[30px] no-underline shadow-[0_6px_20px_rgba(240,120,16,.32)] transition-transform hover:-translate-y-0.5"
           >
             Book a call
           </Link>
@@ -63,7 +62,7 @@ export default function Nav() {
         {/* Mobile CTA only */}
         <Link
           href="/contact"
-          className="p26-burger font-sans font-bold text-[14px] text-white bg-orange px-5 py-2.5 rounded-[24px] no-underline"
+          className="p26-burger font-sans font-bold text-[14px] text-navy bg-orange px-5 py-2.5 rounded-[24px] no-underline"
         >
           Book a call
         </Link>

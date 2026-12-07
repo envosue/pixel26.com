@@ -4,9 +4,9 @@ import Footer from '../components/Footer';
 import ObfuscatedContact from '../components/ObfuscatedContact';
 
 export const metadata = {
-  title: 'Book a Free Call | Pixel26',
+  title: 'Book a Free Growth Audit',
   description:
-    'Book a free 30-minute strategy call with Pixel26. We\'ll review your site, search visibility, and ads — then give you a clear, no-pressure plan.',
+    'Book a free 20-minute Growth Audit with Pixel26. We look at how you get found, booked and brought back, and what to fix first.',
 };
 
 const contactLink = 'text-[19px] text-navy no-underline font-semibold';
@@ -27,7 +27,7 @@ export default function Contact() {
         <div className="absolute inset-0 bg-[url('/web-assets/pixel26-pattern-tile.svg')] bg-[length:200px] opacity-[.06]" />
         <div className="relative max-w-[1240px] mx-auto">
           <div className="font-mono text-[13px] tracking-[.24em] uppercase text-teal-light mb-6">
-            Free strategy call
+            Free Growth Audit
           </div>
           <h1 className="font-display font-bold text-[clamp(40px,6.4vw,82px)] leading-[1.02] tracking-[-.03em] text-white m-0 mb-[22px]">
             Let&apos;s talk about{' '}
@@ -37,8 +37,8 @@ export default function Contact() {
             .
           </h1>
           <p className="text-[clamp(18px,2vw,22px)] leading-[1.6] text-white/[.72] max-w-[600px] m-0">
-            Pick a time that works for you. 30 minutes — we&apos;ll review your site,
-            search visibility, and ads, then hand you a clear action plan.
+            Pick a time that works for you. In 20 minutes we&apos;ll look at how you get
+            found, booked and brought back, and tell you what to fix first.
           </p>
         </div>
       </section>
@@ -69,22 +69,23 @@ export default function Contact() {
             </div>
           </div>
 
-          {/* Calendly inline widget */}
-          <div
-            className="calendly-inline-widget w-full rounded-[22px] overflow-hidden border-[1.5px] border-line shadow-[0_24px_60px_rgba(8,51,68,.08)]"
-            data-url="https://calendly.com/tech-dhaval/30min?hide_gdpr_banner=1&text_color=083344&primary_color=f07810"
-            style={{ minWidth: '320px', height: '700px' }}
-          />
+          {/* GHL booking widget: Growth Call (20 min), Pixel26 account. Bookings land in GHL and start the "Growth Call booked" workflow. */}
+          <div className="w-full rounded-[24px] overflow-hidden border-[1.5px] border-line shadow-[0_24px_64px_rgba(8,51,68,.08)]">
+            <iframe
+              src="https://api.leadconnectorhq.com/widget/booking/Vpi7vilfnkJfmfqsPPAC"
+              title="Book your free Growth Audit"
+              id="Vpi7vilfnkJfmfqsPPAC_booking"
+              scrolling="no"
+              style={{ width: '100%', minWidth: '320px', height: '800px', border: 'none', overflow: 'hidden' }}
+            />
+          </div>
         </div>
       </section>
 
       <Footer />
 
-      {/* Calendly widget script — loaded after page is interactive */}
-      <Script
-        src="https://assets.calendly.com/assets/external/widget.js"
-        strategy="lazyOnload"
-      />
+      {/* GHL embed script: resizes the booking iframe to its content */}
+      <Script src="https://link.msgsndr.com/js/form_embed.js" strategy="lazyOnload" />
     </div>
   );
 }

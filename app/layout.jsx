@@ -7,15 +7,15 @@ import CookieBanner from './components/CookieBanner';
 export const metadata = {
   metadataBase: new URL('https://pixel26.com'),
   title: {
-    default: 'Pixel26 — Digital Studio | Web Design, SEO & Google Ads',
+    default: 'Pixel26 | Get found. Get booked. Get them back.',
     template: '%s | Pixel26',
   },
   description:
-    'Pixel26 is a digital studio that designs premium websites and grows them with SEO and Google Ads. Design craft meets measurable performance.',
-  keywords: ['web design', 'SEO', 'Google Ads', 'digital studio', 'web development'],
+    'Pixel26 helps local appointment businesses get found, get booked and get past customers back: websites, SEO, Google and Meta ads, and follow-up that runs for you.',
+  keywords: ['marketing for appointment businesses', 'med spa marketing', 'dental marketing', 'HVAC marketing', 'customer reactivation', 'web design', 'SEO', 'Google Ads', 'Meta Ads'],
   openGraph: {
-    title: 'Pixel26 — Digital Studio',
-    description: 'Premium websites, then growth through SEO and Google Ads.',
+    title: 'Pixel26 | Get found. Get booked. Get them back.',
+    description: 'Websites, ads and follow-up for local appointment businesses.',
     type: 'website',
     siteName: 'Pixel26',
   },

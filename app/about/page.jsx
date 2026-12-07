@@ -4,7 +4,7 @@ import Footer from '../components/Footer';
 
 export const metadata = {
   title: 'About — A studio where every pixel earns its place',
-  description: 'Pixel26 is a small, senior team pairing design craft with measurable performance across web, SEO and Google Ads.',
+  description: 'Pixel26 helps local appointment businesses get found, get booked and get past customers back, with one team accountable for the result.',
 };
 
 const VALUES = [
@@ -13,8 +13,6 @@ const VALUES = [
   { title: 'Results-led', desc: 'Specifics over slogans. Every decision ties back to a number that matters.' },
   { title: 'Human', desc: 'Warm, responsive and never robotic. You work with people, not a ticket queue.' },
 ];
-
-const STATS = [['150+', 'Projects shipped'], ['12yrs', 'In business'], ['4.9', 'Average client rating'], ['94%', 'Client retention']];
 
 const story = 'text-[18px] leading-[1.7] text-ink-soft m-0 mb-[18px]';
 
@@ -42,9 +40,9 @@ export default function About() {
           <div data-reveal>
             <div className="font-mono text-[13px] tracking-[.2em] uppercase text-teal-dark mb-[18px]">Our story</div>
             <h2 className="font-display font-bold text-[clamp(28px,3.6vw,46px)] leading-[1.1] tracking-[-.02em] m-0 mb-6">Founded on a simple frustration.</h2>
-            <p className={story}>Too many businesses were paying one agency for a pretty website, another for SEO, and a third for ads — none of them talking to each other, and no one accountable for the result.</p>
-            <p className={story}>Pixel26 was built to fix that. One senior team that designs the site, earns the rankings and runs the campaigns — measured by the only number that matters: the growth it drives for you.</p>
-            <p className="text-[18px] leading-[1.7] text-ink-soft m-0">Since 2014 we&apos;ve shipped over 150 projects, and we still treat every launch like our name is on it. Because it is.</p>
+            <p className={story}>Too many businesses were paying one agency for a website, another for ads, and nobody to follow up with the leads or the customers who never came back. No one was accountable for the bookings.</p>
+            <p className={story}>Pixel26 was built to fix that. One team that gets you found, answers every lead fast and invites past customers back, measured by the bookings it brings in.</p>
+            <p className="text-[18px] leading-[1.7] text-ink-soft m-0">We treat every launch like our name is on it. Because it is.</p>
           </div>
           <div data-reveal className="relative bg-navy rounded-[22px] px-10 py-11 text-white overflow-hidden">
             <div className="absolute inset-0 bg-[url('/web-assets/pixel26-pattern-tile.svg')] bg-[length:140px] opacity-[.07]" />
@@ -78,26 +76,13 @@ export default function About() {
         </div>
       </section>
 
-      {/* STATS */}
-      <section className="relative bg-navy py-[clamp(64px,8vw,100px)] px-[clamp(20px,5vw,40px)] overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/web-assets/pixel26-pattern-tile.svg')] bg-[length:200px] opacity-[.05]" />
-        <div className="relative max-w-[1240px] mx-auto grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-[clamp(24px,3vw,40px)]">
-          {STATS.map(([v, l]) => (
-            <div key={l} data-reveal className="text-center">
-              <div className="font-display font-bold text-[clamp(44px,5vw,68px)] text-white leading-none">{v}</div>
-              <div className="text-[15px] text-white/[.66] mt-3.5">{l}</div>
-            </div>
-          ))}
-        </div>
-      </section>
-
       {/* CTA */}
       <section className="relative bg-[linear-gradient(135deg,#0F6F7E_0%,#17A8BE_100%)] py-[clamp(64px,8vw,110px)] px-[clamp(20px,5vw,40px)] overflow-hidden">
         <div className="absolute inset-0 bg-[url('/web-assets/pixel26-pattern-tile.svg')] bg-[length:200px] opacity-[.08]" />
         <div data-reveal className="relative max-w-[820px] mx-auto text-center">
           <h2 className="font-display font-bold text-[clamp(34px,5vw,60px)] leading-[1.05] tracking-[-.02em] text-white m-0 mb-5">Let&apos;s build something that grows.</h2>
-          <p className="text-[clamp(17px,1.9vw,21px)] leading-[1.6] text-white/[.88] max-w-[520px] mx-auto mb-9">Book a free call and meet the team that&apos;ll actually do the work.</p>
-          <Link href="/contact" className="inline-block font-sans font-bold text-[18px] text-white bg-orange px-10 py-[18px] rounded-[34px] no-underline shadow-[0_12px_38px_rgba(8,32,42,.32)] transition-transform hover:-translate-y-0.5">Book a free call →</Link>
+          <p className="text-[clamp(17px,1.9vw,21px)] leading-[1.6] text-white/[.88] max-w-[520px] mx-auto mb-9">Book a free 20-minute Growth Audit and meet the team that&apos;ll actually do the work.</p>
+          <Link href="/contact" className="inline-block font-sans font-bold text-[18px] text-navy bg-orange px-10 py-[18px] rounded-[34px] no-underline shadow-[0_12px_38px_rgba(8,32,42,.32)] transition-transform hover:-translate-y-0.5">Book a free Growth Audit →</Link>
         </div>
       </section>
 

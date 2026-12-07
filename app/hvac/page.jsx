@@ -13,10 +13,10 @@ export const metadata = {
     title: 'HVAC Marketing Agency Alberta | Pixel26',
     description:
       'Web design, local SEO, and Google Ads built specifically for Alberta HVAC companies. Calgary and Edmonton specialists.',
-    url: 'https://pixel26.ca/hvac',
+    url: 'https://pixel26.com/hvac',
     type: 'website',
   },
-  alternates: { canonical: 'https://pixel26.ca/hvac' },
+  alternates: { canonical: 'https://pixel26.com/hvac' },
 };
 
 const schema = {
@@ -26,7 +26,7 @@ const schema = {
   provider: {
     '@type': 'LocalBusiness',
     name: 'Pixel26',
-    url: 'https://pixel26.ca',
+    url: 'https://pixel26.com',
     address: { '@type': 'PostalAddress', addressRegion: 'AB', addressCountry: 'CA' },
   },
   areaServed: { '@type': 'Province', name: 'Alberta' },
@@ -37,7 +37,7 @@ const SEC  = 'py-[clamp(70px,9vw,128px)] px-[clamp(20px,5vw,40px)]';
 const WRAP = 'max-w-[1240px] mx-auto';
 const LABEL = 'font-mono text-[13px] tracking-[.2em] uppercase text-teal-dark mb-[18px]';
 const H2   = 'font-display font-bold text-[clamp(34px,4.6vw,60px)] leading-[1.05] tracking-[-.025em] text-navy m-0';
-const btnPrimary = 'inline-block font-sans font-bold text-[17px] text-white bg-orange px-[34px] py-4 rounded-[34px] no-underline shadow-[0_8px_26px_rgba(240,120,16,.4)] transition-transform hover:-translate-y-0.5';
+const btnPrimary = 'inline-block font-sans font-bold text-[17px] text-navy bg-orange px-[34px] py-4 rounded-[34px] no-underline shadow-[0_8px_26px_rgba(240,120,16,.4)] transition-transform hover:-translate-y-0.5';
 
 const WHY = [
   { title: 'HVAC-specific copy', desc: 'Every headline, service description, and ad we write is grounded in how Alberta homeowners search for heating and cooling help — not adapted from a generic template.' },
@@ -190,7 +190,7 @@ export default function HVACHub() {
         <div className={`relative ${WRAP} text-center`}>
           <div className="font-mono text-[13px] tracking-[.2em] uppercase text-white/60 mb-5">Not sure where to start?</div>
           <h2 className="font-display font-bold text-[clamp(30px,4vw,52px)] leading-[1.1] tracking-[-.02em] text-white m-0 mb-6 max-w-[680px] mx-auto">
-            Book a free 30-minute audit. We'll show you exactly where you're losing jobs online.
+            Book a free 20-minute Growth Audit. We'll show you exactly where you're losing jobs online.
           </h2>
           <Link href="/contact" className={btnPrimary + ' text-[18px] px-[44px] py-[18px]'}>
             Book your free audit →

@@ -13,10 +13,10 @@ export const metadata = {
     title: 'HVAC Marketing Agency Edmonton | Pixel26',
     description:
       'Premium websites, local SEO, and Google Ads built specifically for Edmonton HVAC companies. Book a free discovery call.',
-    url: 'https://pixel26.ca/hvac/edmonton',
+    url: 'https://pixel26.com/hvac/edmonton',
     type: 'website',
   },
-  alternates: { canonical: 'https://pixel26.ca/hvac/edmonton' },
+  alternates: { canonical: 'https://pixel26.com/hvac/edmonton' },
 };
 
 /* ── JSON-LD schema ─────────────────────────────────────────────────────── */
@@ -27,7 +27,7 @@ const schema = {
   provider: {
     '@type': 'LocalBusiness',
     name: 'Pixel26',
-    url: 'https://pixel26.ca',
+    url: 'https://pixel26.com',
     address: { '@type': 'PostalAddress', addressRegion: 'AB', addressCountry: 'CA' },
   },
   areaServed: { '@type': 'City', name: 'Edmonton', containedInPlace: { '@type': 'Province', name: 'Alberta' } },
@@ -41,16 +41,10 @@ const SEC  = 'py-[clamp(70px,9vw,128px)] px-[clamp(20px,5vw,40px)]';
 const WRAP = 'max-w-[1240px] mx-auto';
 const LABEL = 'font-mono text-[13px] tracking-[.2em] uppercase text-teal-dark mb-[18px]';
 const H2   = 'font-display font-bold text-[clamp(34px,4.6vw,60px)] leading-[1.05] tracking-[-.025em] text-navy m-0';
-const btnPrimary = 'inline-block font-sans font-bold text-[17px] text-white bg-orange px-[34px] py-4 rounded-[34px] no-underline shadow-[0_8px_26px_rgba(240,120,16,.4)] transition-transform hover:-translate-y-0.5';
+const btnPrimary = 'inline-block font-sans font-bold text-[17px] text-navy bg-orange px-[34px] py-4 rounded-[34px] no-underline shadow-[0_8px_26px_rgba(240,120,16,.4)] transition-transform hover:-translate-y-0.5';
 const btnGhost   = 'inline-block font-sans font-semibold text-[16px] text-white bg-transparent px-8 py-4 rounded-[34px] no-underline border-[1.5px] border-white/30 hover:bg-white/[.08] transition-colors';
 
 /* ── Data ───────────────────────────────────────────────────────────────── */
-const STATS = [
-  { num: '–30°C',  label: 'Average Edmonton winter low — meaning furnace failures happen fast, and homeowners search for HVAC help immediately' },
-  { num: '7 mo',   label: 'Effective heating season in Edmonton — longer than almost any other major Canadian city' },
-  { num: '1,100+', label: 'HVAC companies serving Edmonton metro, with the majority still running outdated or non-existent websites' },
-  { num: '90 days',label: 'Our guarantee window for measurable SEO ranking improvements on the Grow package' },
-];
 
 const PAINS = [
   {
@@ -117,7 +111,7 @@ const FAQ = [
   },
   {
     q: 'What are your guarantees?',
-    a: 'Launch: live in 5 weeks or we keep working at no charge. Grow: measurable ranking improvements in 90 days or Month 4 is on us. Scale: beat your current cost-per-lead in 60 days or Month 2 is fully refunded. Every guarantee is in writing.',
+    a: 'Two, both in writing. Our 90-Day Payback Guarantee: if the follow-up system doesn\'t pay for itself in 90 days, we keep working free until it does. And a new website goes live in 5 weeks, or we keep working free until it ships.',
   },
 ];
 
@@ -157,11 +151,10 @@ export default function HVACEdmonton() {
 
           <div className="flex flex-wrap gap-4 items-center">
             <Link href="/contact" className={btnPrimary}>Book a free discovery call</Link>
-            <Link href="#packages" className={btnGhost}>See packages →</Link>
           </div>
 
           <div className="mt-12 pt-8 border-t border-teal-light/[.14] flex flex-wrap gap-6 items-center">
-            {['5-week delivery guarantee', 'Edmonton suburb targeting', '90-day ranking guarantee', 'Cost-per-lead guarantee'].map((t) => (
+            {['Website live in 5 weeks, in writing', '90-Day Payback Guarantee', 'Free 20-minute Growth Audit'].map((t) => (
               <span key={t} className="flex items-center gap-2 font-mono text-[12px] tracking-[.06em] text-teal-light/80">
                 <span className="text-teal-light">✓</span> {t}
               </span>
@@ -183,32 +176,6 @@ export default function HVACEdmonton() {
                 <div className="text-[32px] mb-5">{p.icon}</div>
                 <h3 className="font-display font-bold text-[21px] text-navy mb-3 leading-[1.2]">{p.title}</h3>
                 <p className="text-[16px] leading-[1.65] text-ink-soft m-0">{p.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── STATS ── */}
-      <section
-        className={'relative overflow-hidden ' + SEC}
-        style={{ background: 'linear-gradient(135deg,#062430 0%,#083344 100%)' }}
-      >
-        <div className="absolute inset-0 bg-[url('/web-assets/pixel26-pattern-tile.svg')] bg-[length:200px] opacity-[.05]" />
-        <div className={`relative ${WRAP}`}>
-          <div className="text-center max-w-[700px] mx-auto mb-[clamp(44px,5vw,68px)]">
-            <div className="font-mono text-[13px] tracking-[.2em] uppercase text-teal-light mb-4">Edmonton's HVAC reality</div>
-            <h2 className="font-display font-bold text-[clamp(30px,4vw,48px)] tracking-[-.02em] text-white leading-[1.1] m-0">
-              Edmonton runs one of the longest heating seasons in Canada.{' '}
-              <span className="text-orange">Your online presence has to match.</span>
-            </h2>
-          </div>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-[clamp(20px,3vw,40px)]">
-            {STATS.map((st) => (
-              <div key={st.num} className="text-center">
-                <div className="font-display font-bold text-[clamp(40px,5.5vw,66px)] leading-none text-white tracking-[-.02em]">{st.num}</div>
-                <div className="w-8 h-[3px] bg-teal rounded-[2px] my-4 mx-auto" />
-                <div className="text-[14px] leading-[1.5] text-white/60 max-w-[200px] mx-auto">{st.label}</div>
               </div>
             ))}
           </div>
@@ -269,17 +236,16 @@ export default function HVACEdmonton() {
               </div>
             </div>
 
-            <div className="bg-navy rounded-[28px] p-[clamp(28px,4vw,48px)]">
-              <div className="font-mono text-[12px] tracking-[.2em] uppercase text-teal-light mb-6">Edmonton by the numbers</div>
+            <div className="bg-navy rounded-[24px] p-[clamp(24px,4vw,48px)]">
+              <div className="font-mono text-[12.8px] tracking-[.2em] uppercase text-teal-light mb-6">What we set up for you</div>
               {[
-                { label: 'Edmonton CMA population (2026)', val: '1.5M+' },
-                { label: 'Average heating season length', val: '7 months' },
-                { label: 'Avg residential furnace replace cost', val: '$6K–$14K' },
-                { label: 'Monthly Edmonton HVAC searches', val: '9,500+' },
+                { label: 'Get found', val: 'Website, local SEO, Google and Meta ads' },
+                { label: 'Get booked', val: 'Instant reply to every lead, missed-call text-back, reminders' },
+                { label: 'Get them back', val: 'Past-customer invites, Google review asks, referrals' },
               ].map((row) => (
-                <div key={row.label} className="flex justify-between items-center py-4 border-b border-white/10 last:border-0">
-                  <span className="text-[15px] text-white/60 max-w-[60%] leading-[1.4]">{row.label}</span>
-                  <span className="font-display font-bold text-[22px] text-orange">{row.val}</span>
+                <div key={row.label} className="py-4 border-b border-white/10 last:border-0">
+                  <div className="font-display font-bold text-[20px] leading-[24px] text-orange mb-2">{row.label}</div>
+                  <div className="text-[16px] leading-[24px] text-white/[.72]">{row.val}</div>
                 </div>
               ))}
             </div>
@@ -302,114 +268,6 @@ export default function HVACEdmonton() {
                 <p className="text-[15px] leading-[1.6] text-ink-soft m-0">{step.desc}</p>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── PACKAGES ── */}
-      <section id="packages" className={'bg-cloud ' + SEC}>
-        <div className={WRAP}>
-          <div className="text-center max-w-[640px] mx-auto mb-[clamp(40px,5vw,60px)]">
-            <div className={LABEL}>Packages</div>
-            <h2 className={H2}>Three ways in. Every one includes a <span className="text-teal">written guarantee.</span></h2>
-          </div>
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
-            {[
-              {
-                name: 'Launch',
-                service: 'Website Build',
-                price: '$12,000',
-                billing: 'one-time',
-                featured: false,
-                desc: 'A premium Edmonton HVAC website live in 5 weeks. Conversion copy written for Alberta homeowners, tracking set up, and a delivery guarantee.',
-                features: [
-                  'Custom 6–8 page HVAC website',
-                  'Conversion copy for Edmonton homeowners',
-                  'Core Web Vitals 90+ score guarantee',
-                  'Call tracking + GA4 setup',
-                  'On-page SEO, schema & 60-day support',
-                  'Figma file — you own the design',
-                ],
-                guarantee: 'Live in 5 weeks or we work free until we ship.',
-                cta: 'Start your site',
-              },
-              {
-                name: 'Grow',
-                service: 'Website + SEO',
-                price: '$5,000',
-                billing: '/mo · 3-month min',
-                featured: true,
-                desc: 'Website in Month 1, Edmonton SEO that compounds every month after — one team owning both.',
-                features: [
-                  'Website built in Month 1 (value: $12,000)',
-                  'Local SEO targeting Edmonton HVAC keywords',
-                  '3 long-form service/location pages per month',
-                  'Google Business Profile optimisation',
-                  'Monthly ranking dashboard + strategy call',
-                  'Suburb & satellite city content',
-                ],
-                guarantee: 'Measurable ranking improvements in 90 days or Month 4 is free.',
-                cta: 'Book a call',
-              },
-              {
-                name: 'Scale',
-                service: 'Website + SEO + Google Ads',
-                price: '$7,500',
-                billing: '/mo · 3-month min',
-                featured: false,
-                desc: 'The full growth engine — premium website, Edmonton SEO, and Google Ads running from day one.',
-                features: [
-                  'Everything in Grow (website + SEO)',
-                  'Google Ads targeting Edmonton HVAC searches',
-                  'Emergency + seasonal campaign structure',
-                  'Conversion tracking to booked jobs',
-                  'A/B ad testing across 3 variants/month',
-                  'Bi-weekly strategy calls + full-funnel dashboard',
-                ],
-                guarantee: 'Beat your current cost-per-lead in 60 days or Month 2 is refunded.',
-                cta: 'Talk to us',
-              },
-            ].map((plan) => {
-              const f = plan.featured;
-              return (
-                <div
-                  key={plan.name}
-                  className={'flex flex-col h-full rounded-[24px] ' + (f ? 'bg-navy border-[1.5px] border-teal-dark shadow-[0_30px_70px_rgba(8,51,68,.28)] -translate-y-2' : 'bg-white border-[1.5px] border-line')}
-                >
-                  <div className={'rounded-t-[22px] px-[30px] py-5 border-b ' + (f ? 'bg-white/[.06] border-white/10' : 'bg-cloud border-line')}>
-                    <div className="flex items-center justify-between mb-1">
-                      <span className={'font-mono text-[11px] tracking-[.18em] uppercase font-semibold ' + (f ? 'text-teal-light' : 'text-teal-dark')}>{plan.service}</span>
-                      {f && <span className="font-mono text-[10px] tracking-[.14em] uppercase text-white bg-orange px-2.5 py-1 rounded-[20px]">Most popular</span>}
-                    </div>
-                    <div className={'font-display font-bold text-[26px] tracking-[-.02em] ' + (f ? 'text-white' : 'text-navy')}>{plan.name}</div>
-                  </div>
-                  <div className="flex flex-col flex-1 px-[30px] pt-6 pb-[30px]">
-                    <div className="flex items-baseline gap-1 mb-1">
-                      <span className={'font-display font-bold text-[42px] tracking-[-.03em] leading-none ' + (f ? 'text-white' : 'text-navy')}>{plan.price}</span>
-                      <span className={'font-mono text-[14px] ' + (f ? 'text-white/55' : 'text-[#7A98A4]')}>{plan.billing}</span>
-                    </div>
-                    <p className={'text-[14px] leading-[1.55] mb-5 mt-2 ' + (f ? 'text-white/60' : 'text-ink-soft')}>{plan.desc}</p>
-                    <ul className="flex flex-col gap-2.5 mb-6 flex-1">
-                      {plan.features.map((feat) => (
-                        <li key={feat} className={'flex items-start gap-2.5 text-[14px] leading-[1.5] ' + (f ? 'text-white/80' : 'text-ink-soft')}>
-                          <span className={'shrink-0 font-bold ' + (f ? 'text-teal-light' : 'text-teal')}>✓</span>
-                          {feat}
-                        </li>
-                      ))}
-                    </ul>
-                    <div className={'text-[12px] leading-[1.5] mb-5 px-3 py-2.5 rounded-[10px] ' + (f ? 'bg-white/[.07] text-white/60' : 'bg-cloud text-ink-soft')}>
-                      <span className="font-semibold">Guarantee:</span> {plan.guarantee}
-                    </div>
-                    <Link
-                      href="/contact"
-                      className={'block text-center font-bold text-[16px] py-3.5 rounded-[34px] no-underline transition-all ' + (f ? 'bg-orange text-white hover:bg-[#e86a0a] shadow-[0_6px_20px_rgba(240,120,16,.4)]' : 'bg-navy text-white hover:bg-[#0d4a62]')}
-                    >
-                      {plan.cta}
-                    </Link>
-                  </div>
-                </div>
-              );
-            })}
           </div>
         </div>
       </section>
@@ -447,7 +305,7 @@ export default function HVACEdmonton() {
             <span className="text-navy">before the next cold snap.</span>
           </h2>
           <p className="text-[18px] leading-[1.65] text-white/85 m-0 mb-10 max-w-[520px] mx-auto">
-            Free 30-minute discovery call. We'll review your current online presence and show you exactly where Edmonton homeowners aren't finding you.
+            Free 20-minute Growth Audit. We'll review your current online presence and show you exactly where Edmonton homeowners aren't finding you.
           </p>
           <Link href="/contact" className={btnPrimary + ' text-[18px] px-[44px] py-[18px]'}>
             Book your free audit →

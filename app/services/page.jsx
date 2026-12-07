@@ -127,9 +127,9 @@ export default function Services() {
               <div className="h-2 w-[95%] bg-white/[.22] rounded-[4px] mb-1.5" />
               <div className="h-2 w-[70%] bg-white/[.22] rounded-[4px] mb-6" />
               <div className="grid grid-cols-3 gap-3">
-                <div className="bg-teal-light/10 border border-teal-light/20 rounded-[12px] px-3 py-3.5"><div className="font-display font-bold text-[22px]">7.2×</div><div className="text-[11px] text-white/60 mt-[3px]">ROAS</div></div>
-                <div className="bg-teal-light/10 border border-teal-light/20 rounded-[12px] px-3 py-3.5"><div className="font-display font-bold text-[22px]">−41%</div><div className="text-[11px] text-white/60 mt-[3px]">CPL</div></div>
-                <div className="bg-orange/[.14] border border-orange/30 rounded-[12px] px-3 py-3.5"><div className="font-display font-bold text-[22px]">3.4×</div><div className="text-[11px] text-white/60 mt-[3px]">Leads</div></div>
+                <div className="bg-teal-light/10 border border-teal-light/20 rounded-[12px] px-3 py-3.5"><div className="font-display font-bold text-[22px]">Leads</div><div className="text-[11px] text-white/60 mt-[3px]">tracked</div></div>
+                <div className="bg-teal-light/10 border border-teal-light/20 rounded-[12px] px-3 py-3.5"><div className="font-display font-bold text-[22px]">Calls</div><div className="text-[11px] text-white/60 mt-[3px]">tracked</div></div>
+                <div className="bg-orange/[.14] border border-orange/30 rounded-[12px] px-3 py-3.5"><div className="font-display font-bold text-[22px]">Bookings</div><div className="text-[11px] text-white/60 mt-[3px]">tracked</div></div>
               </div>
             </div>
           </div>
@@ -164,7 +164,7 @@ export default function Services() {
         <div data-reveal className="relative max-w-[820px] mx-auto text-center">
           <h2 className="font-display font-bold text-[clamp(34px,5vw,60px)] leading-[1.05] tracking-[-.02em] text-white m-0 mb-5">Not sure where to start?</h2>
           <p className="text-[clamp(17px,1.9vw,21px)] leading-[1.6] text-white/[.88] max-w-[540px] mx-auto mb-9">Tell us your goals and we&apos;ll point you at the quickest wins — no pressure, no jargon.</p>
-          <Link href="/contact" className="inline-block font-sans font-bold text-[18px] text-white bg-orange px-10 py-[18px] rounded-[34px] no-underline shadow-[0_12px_38px_rgba(8,32,42,.32)] transition-transform hover:-translate-y-0.5">Book a free call →</Link>
+          <Link href="/contact" className="inline-block font-sans font-bold text-[18px] text-navy bg-orange px-10 py-[18px] rounded-[34px] no-underline shadow-[0_12px_38px_rgba(8,32,42,.32)] transition-transform hover:-translate-y-0.5">Book a free Growth Audit →</Link>
         </div>
       </section>
 

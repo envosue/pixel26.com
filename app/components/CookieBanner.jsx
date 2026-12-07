@@ -78,7 +78,7 @@ export default function CookieBanner() {
           </button>
           <button
             onClick={() => respond('accepted')}
-            className="font-sans font-semibold text-[14px] text-white bg-orange border-0 rounded-[30px] px-6 py-2.5 cursor-pointer shadow-[0_4px_14px_rgba(240,120,16,.4)] hover:opacity-90 transition-opacity whitespace-nowrap"
+            className="font-sans font-semibold text-[14px] text-navy bg-orange border-0 rounded-[30px] px-6 py-2.5 cursor-pointer shadow-[0_4px_14px_rgba(240,120,16,.4)] hover:opacity-90 transition-opacity whitespace-nowrap"
           >
             Accept all
           </button>
