@@ -6,7 +6,7 @@ export const metadata = {
   description: 'How Envosue Inc. operating as Pixel26 collects, uses, and protects your personal information, in compliance with Alberta PIPA and PIPEDA.',
 };
 
-const EFFECTIVE = 'June 26, 2026';
+const EFFECTIVE = 'December 7, 2026';
 
 /* ── Typography helpers ── */
 const H2  = 'font-display font-bold text-[clamp(18px,2vw,22px)] text-teal-dark mt-[clamp(40px,5vw,56px)] mb-[14px] tracking-[-.01em] pb-[10px] border-b border-line';
@@ -47,7 +47,7 @@ export default function Privacy() {
             Envosue Inc., incorporated under the <em>Canada Business Corporations Act</em>, RSC 1985, c C-44, and
             operating under the trade name <strong>Pixel26</strong> ("Pixel26", "we", "us", or "our"), with its
             principal place of business in Alberta, Canada, is committed to protecting the personal information of
-            clients, prospective clients, and visitors to our website at pixel26.ca (the "Site").
+            clients, prospective clients, and visitors to our website at pixel26.com (the "Site").
           </p>
           <p className={P}>
             This Privacy Policy describes how we collect, use, disclose, retain, and protect personal information
@@ -58,7 +58,7 @@ export default function Privacy() {
           <div className={NOTE}>
             By using our Site or engaging our services, you consent to the collection, use, and disclosure of your
             personal information as described in this Policy. You may withdraw consent at any time, subject to
-            legal or contractual restrictions, by contacting us as set out in Section 11.
+            legal or contractual restrictions, by contacting us as set out in Section 13.
           </div>
 
           {/* 1 */}
@@ -67,21 +67,23 @@ export default function Privacy() {
             Pixel26 is responsible for all personal information in its possession or custody, including information
             transferred to third-party service providers for processing on our behalf. Our designated Privacy
             Officer is accountable for compliance with PIPA and may be reached through the contact form at{' '}
-            <a href="/contact" className="text-teal-dark font-semibold underline underline-offset-2">pixel26.ca/contact</a>.
+            <a href="/contact" className="text-teal-dark font-semibold underline underline-offset-2">pixel26.com/contact</a>.
           </p>
 
           {/* 2 */}
           <h2 className={H2}>2 · Personal Information We Collect</h2>
           <h3 className={H3}>2.1 Information you provide directly</h3>
           <ul className={UL}>
-            <li className={LI}><strong>Enquiry & contact data</strong> — name, email address, company or trading name, estimated budget range, service of interest, and project description submitted via our contact form.</li>
+            <li className={LI}><strong>Enquiry & booking data</strong> — name, email address, phone number, business name, website, the answers you give in our forms (for example your goals and budget range), and the time you choose when you book a call through our booking calendar.</li>
+            <li className={LI}><strong>Ad form data</strong> — if you submit a lead form on Facebook or Instagram, Meta passes us the details you entered in that form, including whether you agreed to receive text messages.</li>
             <li className={LI}><strong>Client engagement data</strong> — billing contact details, payment information (processed by our payment processor; we do not store card numbers), and project materials you supply.</li>
             <li className={LI}><strong>Communications</strong> — emails, call notes, or meeting records arising in the course of a client relationship.</li>
           </ul>
           <h3 className={H3}>2.2 Information collected automatically</h3>
           <ul className={UL}>
             <li className={LI}><strong>Log & technical data</strong> — IP address, browser type and version, operating system, referring URL, pages visited, time and date of access, and session duration.</li>
-            <li className={LI}><strong>Analytics data</strong> — aggregated, anonymised usage patterns collected through Google Analytics 4 (see Section 6).</li>
+            <li className={LI}><strong>Analytics data</strong> — usage patterns collected through Google Analytics 4 (see Section 6).</li>
+            <li className={LI}><strong>Advertising data</strong> — if you accept cookies, information about how you reached our Site from an ad and which actions you took (for example booking a call), collected through Google Ads conversion tracking and the Meta Pixel (see Section 6). This includes click identifiers and cookie or device identifiers.</li>
           </ul>
           <p className={P}>
             We collect only the personal information that is reasonably required for the identified purposes below.
@@ -93,12 +95,13 @@ export default function Privacy() {
           <h2 className={H2}>3 · Purposes for Collection, Use, and Disclosure</h2>
           <p className={P}>We collect and use personal information for the following purposes, which we identify at or before the time of collection:</p>
           <ul className={UL}>
-            <li className={LI}>Responding to enquiries submitted through our contact form or by email.</li>
-            <li className={LI}>Providing web design and development, SEO, and Google Ads management services under a client engagement.</li>
+            <li className={LI}>Responding to enquiries and booking requests, including following up by email, by phone, and by text message where you have agreed to receive texts.</li>
+            <li className={LI}>Providing our services under a client engagement: websites, SEO, Google and Meta advertising, and customer follow-up systems.</li>
             <li className={LI}>Managing client relationships, including project communications, progress updates, and billing.</li>
             <li className={LI}>Processing payments and maintaining financial records in compliance with the <em>Income Tax Act</em> (Canada) and applicable Alberta legislation.</li>
             <li className={LI}>Sending commercial electronic messages (newsletters, service announcements) where express or implied consent has been obtained in accordance with CASL. You may unsubscribe from marketing messages at any time by clicking the unsubscribe link in the message or contacting us.</li>
-            <li className={LI}>Improving our Site, services, and client experience through anonymised analytics.</li>
+            <li className={LI}>Improving our Site, services, and client experience through analytics.</li>
+            <li className={LI}>Measuring which of our ads lead to enquiries and bookings, and, if you accept advertising cookies, showing our ads to people who have visited our Site.</li>
             <li className={LI}>Complying with applicable legal obligations and responding to lawful requests from governmental authorities.</li>
           </ul>
           <p className={P}>
@@ -128,33 +131,66 @@ export default function Privacy() {
           </p>
           <ul className={UL}>
             <li className={LI}><strong>Service providers</strong> — vendors and subcontractors who assist us in delivering services (e.g., web hosting, email platforms, payment processors, project management tools). These parties are contractually obligated to protect personal information and may only use it as directed by us.</li>
-            <li className={LI}><strong>Google LLC</strong> — for analytics as described in Section 6.</li>
+            <li className={LI}><strong>HighLevel, Inc. (GoHighLevel)</strong> — our customer relationship platform. It hosts our booking calendar and forms and stores enquiry and client records, and we use it to send emails and text messages.</li>
+            <li className={LI}><strong>Google LLC</strong> — for analytics and for Google Ads conversion tracking, as described in Section 6.</li>
+            <li className={LI}><strong>Meta Platforms, Inc.</strong> — for Facebook and Instagram lead forms and for the Meta Pixel, as described in Section 6.</li>
             <li className={LI}><strong>Legal and regulatory authorities</strong> — where required by applicable law, court order, subpoena, or regulatory requirement. We will notify you of such disclosure to the extent permitted by law.</li>
             <li className={LI}><strong>Business transfers</strong> — in connection with a merger, acquisition, restructuring, or sale of assets, provided the recipient provides equivalent privacy protections.</li>
           </ul>
 
           {/* 6 */}
-          <h2 className={H2}>6 · Google Analytics & Cookies</h2>
+          <h2 className={H2}>6 · Analytics, Advertising & Cookies</h2>
+          <div className={NOTE}>
+            Analytics and advertising tools on our Site stay off until you click <strong>Accept</strong> in our cookie
+            banner. If you click <strong>Decline</strong>, only strictly necessary cookies are used. We use Google Consent
+            Mode to pass your choice to Google&apos;s tags.
+          </div>
           <h3 className={H3}>6.1 Google Analytics 4</h3>
           <p className={P}>
-            We use Google Analytics 4 ("GA4") to understand how visitors interact with our Site. GA4 collects
-            anonymised data (including a truncated IP address) about pages visited, session duration, and
-            traffic sources. This data is processed by Google LLC, headquartered in the United States. Google
-            acts as a data processor on our behalf and is subject to Google's Privacy Policy
-            (policies.google.com/privacy). You may opt out of GA4 tracking by installing the{' '}
+            We use Google Analytics 4 (&quot;GA4&quot;) to understand how visitors use our Site: pages visited, session
+            duration, and traffic sources. This data is processed by Google LLC in the United States, subject to
+            Google&apos;s Privacy Policy (policies.google.com/privacy). You may also opt out with the 
             <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer" className="text-teal-dark font-semibold underline underline-offset-2">
               Google Analytics Opt-Out Browser Add-on
             </a>.
           </p>
-          <h3 className={H3}>6.2 Cookies</h3>
-          <p className={P}>Our Site uses the following categories of cookies:</p>
+          <h3 className={H3}>6.2 GoHighLevel booking and forms</h3>
+          <p className={P}>
+            Our booking calendar and forms are provided by HighLevel, Inc. (GoHighLevel). When you book a call or
+            submit a form, the details you enter are stored in our GoHighLevel account so we can confirm your
+            booking, remind you of it, and follow up. GoHighLevel may set cookies that are needed for the calendar
+            and forms to work and to keep your booking session. Its privacy policy is at
+            gohighlevel.com/privacy-policy.
+          </p>
+          <h3 className={H3}>6.3 Google Ads conversion tracking</h3>
+          <p className={P}>
+            If you accept cookies, we use Google Ads conversion tracking to measure whether a visit from one of our
+            Google ads led to an enquiry or a booked call, and we may use Google&apos;s remarketing features to show
+            our ads to people who visited our Site. Google may set cookies such as <code>_gcl_au</code> and read
+            the click identifier (<code>gclid</code>) added to ad links. You can control the ads Google shows you at 
+            <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" className="text-teal-dark font-semibold underline underline-offset-2">adssettings.google.com</a>.
+          </p>
+          <h3 className={H3}>6.4 Meta Pixel</h3>
+          <p className={P}>
+            If you accept cookies, we use the Meta Pixel, a tool from Meta Platforms, Inc., to measure whether visits
+            from our Facebook and Instagram ads lead to enquiries or bookings, and to show our ads to people who
+            visited our Site. The Meta Pixel may set cookies such as <code>_fbp</code> and <code>_fbc</code> and
+            sends Meta information about your visit, such as the pages you view and the actions you take. Meta may
+            link this to your Facebook or Instagram account under its own Privacy Policy (facebook.com/privacy/policy).
+            You can manage how Meta uses this information in your 
+            <a href="https://www.facebook.com/adpreferences" target="_blank" rel="noopener noreferrer" className="text-teal-dark font-semibold underline underline-offset-2">Facebook ad preferences</a>.
+          </p>
+          <h3 className={H3}>6.5 Cookies we use</h3>
           <ul className={UL}>
-            <li className={LI}><strong>Strictly necessary cookies</strong> — essential for the Site to function. These cannot be disabled without affecting core functionality.</li>
-            <li className={LI}><strong>Analytics cookies</strong> — Google Analytics 4 cookies (<code>_ga</code>, <code>_ga_*</code>) used to measure and improve Site performance. These are optional.</li>
+            <li className={LI}><strong>Strictly necessary</strong> — needed for the Site to work and to remember your cookie choice. Always on.</li>
+            <li className={LI}><strong>Booking and forms</strong> — set by GoHighLevel so the booking calendar and forms work.</li>
+            <li className={LI}><strong>Analytics</strong> — Google Analytics 4 (<code>_ga</code>, <code>_ga_*</code>). Only after you accept.</li>
+            <li className={LI}><strong>Advertising</strong> — Google Ads (<code>_gcl_au</code>) and the Meta Pixel (<code>_fbp</code>, <code>_fbc</code>). Only after you accept.</li>
           </ul>
           <p className={P}>
-            Most web browsers allow you to manage cookies through browser settings. Disabling analytics cookies
-            will not affect your ability to use our Site but will limit our ability to understand and improve it.
+            To change your choice, clear this Site&apos;s data in your browser settings; the cookie banner will appear
+            again on your next visit. Most browsers also let you block or delete cookies. Declining analytics and
+            advertising cookies does not affect your ability to use our Site or book a call.
           </p>
 
           {/* 7 */}
@@ -167,6 +203,7 @@ export default function Privacy() {
             <li className={LI}><strong>Contact enquiries</strong> — retained for up to 24 months from the date of last contact, after which they are securely deleted.</li>
             <li className={LI}><strong>Client engagement records</strong> — retained for a minimum of 7 years from the close of the engagement, in compliance with the <em>Income Tax Act</em> (Canada) and applicable Alberta tax requirements.</li>
             <li className={LI}><strong>Analytics data</strong> — retained by Google Analytics in accordance with our configured data retention setting (default: 14 months).</li>
+            <li className={LI}><strong>Advertising data</strong> — retained by Google and Meta under their own retention policies and our account settings.</li>
           </ul>
           <p className={P}>
             When personal information is no longer required, we destroy, erase, or de-identify it in a secure manner.
@@ -202,7 +239,7 @@ export default function Privacy() {
           <p className={P}>
             To exercise any of these rights, please submit a written request to our Privacy Officer via the
             contact form at{' '}
-            <a href="/contact" className="text-teal-dark font-semibold underline underline-offset-2">pixel26.ca/contact</a>.
+            <a href="/contact" className="text-teal-dark font-semibold underline underline-offset-2">pixel26.com/contact</a>.
             We may require verification of your identity before processing a request. There is no fee for
             an access request unless the request is manifestly unfounded or excessive.
           </p>
@@ -210,7 +247,7 @@ export default function Privacy() {
           {/* 10 */}
           <h2 className={H2}>10 · Transfers Outside Canada</h2>
           <p className={P}>
-            Some of our service providers, including Google LLC, process personal information outside Canada,
+            Some of our service providers, including HighLevel, Inc., Google LLC, and Meta Platforms, Inc., process personal information outside Canada,
             including in the United States. When personal information is transferred outside Alberta or Canada,
             it may be subject to the laws of that jurisdiction, including lawful access by foreign governmental
             authorities. We take reasonable steps to ensure that service providers outside Canada protect
