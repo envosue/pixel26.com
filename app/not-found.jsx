@@ -5,7 +5,7 @@ import Nav from './components/Nav';
 // The ascending pixel bars are the brand motif; the orange top pixel drops off the chart.
 const BARS = [1, 2, 3, 4, 4];
 const btnPrimary =
-  'inline-block font-sans font-extrabold text-[20px] leading-[24px] text-navy-deep bg-orange px-8 py-4 rounded-[32px] no-underline transition-[transform,background-color] hover:-translate-y-0.5 hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-4 focus-visible:outline-teal-light';
+  'p26-cta p26-cta--dark font-sans font-extrabold text-[20px] leading-[24px] px-8 py-4 no-underline';
 
 export default function NotFound() {
   return (

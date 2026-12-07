@@ -41,7 +41,8 @@ const SEC  = 'py-[clamp(70px,9vw,128px)] px-[clamp(20px,5vw,40px)]';
 const WRAP = 'max-w-[1240px] mx-auto';
 const LABEL = 'font-mono text-[13px] tracking-[.2em] uppercase text-teal-dark mb-[18px]';
 const H2   = 'font-display font-bold text-[clamp(34px,4.6vw,60px)] leading-[1.05] tracking-[-.025em] text-navy m-0';
-const btnPrimary = 'inline-block font-sans font-extrabold text-[20px] leading-[24px] text-navy-deep bg-orange px-[34px] py-4 rounded-[34px] no-underline transition-[transform,background-color] hover:-translate-y-0.5 hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-4 focus-visible:outline-teal-light';
+const btnPrimary = 'p26-cta p26-cta--dark font-sans font-extrabold text-[20px] leading-[24px] px-[34px] py-4 no-underline';
+const btnCta = 'p26-cta font-sans font-extrabold text-[20px] leading-[24px] px-[34px] py-4 no-underline';
 const btnGhost   = 'inline-block font-sans font-semibold text-[16px] text-navy bg-transparent px-8 py-4 rounded-[34px] no-underline border-[1.5px] border-navy/25 hover:border-navy/50 transition-colors';
 
 /* ── Data ───────────────────────────────────────────────────────────────── */
@@ -315,7 +316,7 @@ export default function HVACCalgary() {
           <p className="text-[18px] leading-[1.65] text-white/85 m-0 mb-10 max-w-[520px] mx-auto">
             Free 20-minute Growth Audit. We'll audit your current online presence and show you exactly where the opportunities are.
           </p>
-          <Link href="/contact" className={btnPrimary + ' text-[18px] px-[44px] py-[18px]'}>
+          <Link href="/contact" className={btnCta + ' px-[44px] py-[18px]'}>
             Book your free audit →
           </Link>
           <div className="mt-8 flex flex-wrap gap-4 justify-center">

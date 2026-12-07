@@ -8,7 +8,7 @@ const SEC = 'py-[clamp(70px,9vw,128px)] px-[clamp(20px,5vw,40px)]';
 const WRAP = 'max-w-[1240px] mx-auto';
 const LABEL = 'font-mono text-[13px] tracking-[.2em] uppercase text-teal-dark mb-[18px]';
 const H2 = 'font-display font-bold text-[clamp(34px,4.6vw,60px)] leading-[1.05] tracking-[-.025em] text-navy m-0';
-const btnPrimary = 'inline-block font-sans font-extrabold text-[20px] leading-[24px] text-navy-deep bg-orange px-[34px] py-4 rounded-[34px] no-underline transition-[transform,background-color] hover:-translate-y-0.5 hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-4 focus-visible:outline-teal-light';
+const btnPrimary = 'p26-cta p26-cta--dark font-sans font-extrabold text-[20px] leading-[24px] px-[34px] py-4 no-underline';
 const btnGhost = 'inline-block font-sans font-semibold text-[17px] text-white bg-transparent px-8 py-4 rounded-[34px] no-underline border-[1.5px] border-teal-light/40 hover:bg-white/[.08] hover:border-teal-light/60 transition-colors';
 
 function buildPixels() {
@@ -165,7 +165,7 @@ export default function Home() {
         <div data-reveal className="relative max-w-[880px] mx-auto text-center">
           <h2 className="font-display font-bold text-[clamp(36px,5.4vw,68px)] leading-[1.04] tracking-[-.025em] text-white m-0 mb-[22px]">Ready for a fuller calendar?</h2>
           <p className="text-[clamp(18px,2vw,22px)] leading-[1.6] text-white/[.88] max-w-[560px] mx-auto mb-10">Book your free 20-minute Growth Audit. We&apos;ll look at how you get found, booked and brought back, and what to fix first.</p>
-          <Link href="/contact" className="inline-block font-sans font-extrabold text-[20px] leading-[24px] text-navy-deep bg-orange px-10 py-[18px] rounded-[34px] no-underline transition-[transform,background-color] hover:-translate-y-0.5 hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-4 focus-visible:outline-teal-light">Book a free Growth Audit →</Link>
+          <Link href="/contact" className="p26-cta font-sans font-extrabold text-[20px] leading-[24px] px-10 py-[18px] no-underline">Book a free Growth Audit →</Link>
         </div>
       </section>
 

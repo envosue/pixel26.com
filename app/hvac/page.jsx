@@ -37,7 +37,8 @@ const SEC  = 'py-[clamp(70px,9vw,128px)] px-[clamp(20px,5vw,40px)]';
 const WRAP = 'max-w-[1240px] mx-auto';
 const LABEL = 'font-mono text-[13px] tracking-[.2em] uppercase text-teal-dark mb-[18px]';
 const H2   = 'font-display font-bold text-[clamp(34px,4.6vw,60px)] leading-[1.05] tracking-[-.025em] text-navy m-0';
-const btnPrimary = 'inline-block font-sans font-extrabold text-[20px] leading-[24px] text-navy-deep bg-orange px-[34px] py-4 rounded-[34px] no-underline transition-[transform,background-color] hover:-translate-y-0.5 hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-4 focus-visible:outline-teal-light';
+const btnPrimary = 'p26-cta p26-cta--dark font-sans font-extrabold text-[20px] leading-[24px] px-[34px] py-4 no-underline';
+const btnCta = 'p26-cta font-sans font-extrabold text-[20px] leading-[24px] px-[34px] py-4 no-underline';
 
 const WHY = [
   { title: 'HVAC-specific copy', desc: 'Every headline, service description, and ad we write is grounded in how Alberta homeowners search for heating and cooling help — not adapted from a generic template.' },
@@ -192,7 +193,7 @@ export default function HVACHub() {
           <h2 className="font-display font-bold text-[clamp(30px,4vw,52px)] leading-[1.1] tracking-[-.02em] text-white m-0 mb-6 max-w-[680px] mx-auto">
             Book a free 20-minute Growth Audit. We'll show you exactly where you're losing jobs online.
           </h2>
-          <Link href="/contact" className={btnPrimary + ' text-[18px] px-[44px] py-[18px]'}>
+          <Link href="/contact" className={btnCta + ' px-[44px] py-[18px]'}>
             Book your free audit →
           </Link>
         </div>

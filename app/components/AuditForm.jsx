@@ -89,7 +89,7 @@ export default function AuditForm() {
       <button
         type="submit"
         disabled={status === 'sending'}
-        className="w-full sm:w-auto font-sans font-extrabold text-[16px] text-navy-deep bg-orange px-8 py-4 rounded-[30px] transition-[transform,background-color] hover:-translate-y-0.5 disabled:opacity-60 disabled:hover:translate-y-0 hover:bg-[#FF8A2A] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-4 focus-visible:outline-teal-light"
+        className="p26-cta w-full sm:w-auto font-sans font-extrabold text-[16px] px-8 py-4 disabled:opacity-60"
       >
         {status === 'sending' ? 'Sending…' : 'Request my free Growth Audit →'}
       </button>
