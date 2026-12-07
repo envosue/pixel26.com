@@ -5,8 +5,8 @@
  * Shows on first visit. Stores preference in localStorage under 'p26_cookie_consent'.
  * Values: 'accepted' | 'declined'
  *
- * On decline: only strictly necessary cookies run (no analytics, no Calendly tracking).
- * On accept: all cookies permitted (Calendly session, future analytics).
+ * On decline: only strictly necessary cookies run (no analytics, no booking-widget tracking).
+ * On accept: all cookies permitted (GoHighLevel booking widget, future analytics).
  */
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
@@ -56,7 +56,7 @@ export default function CookieBanner() {
         {/* Text */}
         <div className="flex-1 text-[14px] leading-[1.65] text-white/80">
           <span className="font-semibold text-white">We use cookies</span> to enable booking
-          (Calendly) and analyse site performance. By clicking{' '}
+          (GoHighLevel) and analyse site performance. By clicking{' '}
           <span className="text-teal-light font-semibold">Accept</span>, you consent to our use
           of cookies as described in our{' '}
           <Link
