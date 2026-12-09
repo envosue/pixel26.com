@@ -41,7 +41,7 @@ export async function POST(request) {
   //   const resend = new Resend(process.env.RESEND_API_KEY);
   //   await resend.emails.send({
   //     from: 'site@pixel26.com',
-  //     to: 'hello@pixel26.com',
+  //     to: 'dhaval@pixel26.com',
   //     subject: `New enquiry from ${name}`,
   //     text: JSON.stringify(data, null, 2),
   //   });

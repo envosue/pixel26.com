@@ -9,11 +9,11 @@ export default function ObfuscatedContact({ kind, className }) {
 
   useEffect(() => {
     if (kind === 'email') {
-      const addr = 'hello' + String.fromCharCode(64) + 'pixel26' + '.' + 'com';
+      const addr = 'dhaval' + String.fromCharCode(64) + 'pixel26' + '.' + 'com';
       setVal({ href: 'mailto:' + addr, label: addr });
     } else {
-      const tel = '+1' + '647' + '862' + '2923';
-      setVal({ href: 'tel:' + tel, label: '+1 (647) 862-2923' });
+      const tel = '+1' + '825' + '460' + '9933';
+      setVal({ href: 'tel:' + tel, label: '+1 (825) 460-9933' });
     }
   }, [kind]);
 
